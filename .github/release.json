@@ -1,0 +1,11 @@
+{
+  "apps": {
+    "n8n": {
+      "paths": [],
+      "dokploy": {
+        "kind": "application",
+        "id": "qkBY3mHzru_qOqSQ0cj0g"
+      }
+    }
+  }
+}
